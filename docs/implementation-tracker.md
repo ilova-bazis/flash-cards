@@ -25,6 +25,7 @@ This log breaks the project into manageable workstreams and tracks the current i
 - **Deck overview `/deck/[letter]`** — `Done`
 - **Random deck `/deck/random`** — `Done`
 - **Study session `/study/[mode]/[letter]`** — `Done`
+- **Questions index `/questions`** — `Done`
 - **Sync controls in StudyToolbar** — `Done`
 
 ## Progress & Telemetry

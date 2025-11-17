@@ -24,6 +24,7 @@ Server data includes `term` and `definition`; derive `letter = term[0].toUpperCa
    - Flash: show term → reveal definition (or reverse).
    - Quiz: multiple choice (1 correct + 3 distractors).
    - Cram: unscored, rapid flipping.
+   - Exam questions: dedicated question bank with explanations for licensing prep.
 3. Search and filter: fuzzy search by term/definition; filter by letter or tag.
 4. Progress tracking
    - Local (anonymous): stored in localStorage/IndexedDB.

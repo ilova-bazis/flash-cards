@@ -27,6 +27,12 @@ export default async function Home() {
           >
             Study Random Mix
           </Link>
+          <Link
+            href="/questions"
+            className="inline-flex items-center gap-2 rounded-full border border-orange-400/60 bg-orange-400/10 px-5 py-2 text-sm font-medium text-orange-200 transition hover:border-orange-300 hover:bg-orange-400/20"
+          >
+            Practice Questions
+          </Link>
           <a
             href="#decks"
             className="inline-flex items-center gap-2 rounded-full border border-stone-700 px-5 py-2 text-sm font-medium text-stone-200 transition hover:border-emerald-400 hover:text-emerald-300"
