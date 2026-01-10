@@ -1,4 +1,4 @@
-import { Deck, Card } from "./types";
+import { Card, Deck } from "./types";
 
 const baseHeaders = {
   "Content-Type": "application/json",
@@ -23,6 +23,8 @@ function getBaseUrl() {
 async function handleResponse<T>(response: Response): Promise<T> {
   if (!response.ok) {
     const message = await response.text();
+    console.log(message);
+    console.log(response.status);
     throw new Error(message || `Request failed with ${response.status}`);
   }
 
